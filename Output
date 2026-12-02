@@ -1,0 +1,17 @@
+$ python student_marks.py
+
+Enter Mathematics marks: 72
+
+Enter Python marks: 65
+
+Enter Chemistry marks: 80
+
+
+
+--- STUDENT MARKS REPORT ---
+
+Total Marks: 217.0
+
+Average Marks: 72.33
+
+Grade: B
